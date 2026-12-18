@@ -7,7 +7,7 @@ FiveM scripts for **QBCore, Qbox, ESX and standalone** servers. Store: **https:/
 | Script | What it does | Download | Video |
 |---|---|---|---|
 | Lumo Postal Map | Day and night map for radar and pause map, with postals. **Open source** | [Free](https://lumo-server.tebex.io/package/7693898) · [GitHub](https://github.com/lumo073/lumo-postalmap) | [Watch](https://youtu.be/Gxq-MJNyiKg) |
-| Lumo Loading | Loading screen with 5 animated layouts | [Free](https://lumo-server.tebex.io/package/7772114) | [Watch](https://youtu.be/bGMzHraAdpI) |
+| Lumo Loading | Loading screen with 5 animated layouts. **Open source** | [Free](https://lumo-server.tebex.io/package/7772114) · [GitHub](https://github.com/lumo073/lumo-loading) | [Watch](https://youtu.be/bGMzHraAdpI) |
 | Lumo Greenscreener | Makes clothing images for your shop menus | [Free](https://lumo-server.tebex.io/package/7747325) | |
 
 ## Scripts
